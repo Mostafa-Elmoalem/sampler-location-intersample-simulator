@@ -1,0 +1,11 @@
+# Ignore local third-party course PDF handout and temporary artifacts
+digital_control_matlab_projects-v4.pdf
+*.asv
+*.slxc
+slprj/
+*.autosave
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+project5_view_*.png
